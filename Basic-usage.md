@@ -44,3 +44,10 @@ Use all scanners and run OSINT reconnaissance :
 ```
 python3 phoneinfoga.py -n +42837544833 -s all --osint
 ```
+
+## Available scanners
+
+Use `any` to disable this feature. Default value: `all`
+
+- numverify
+- ovh
