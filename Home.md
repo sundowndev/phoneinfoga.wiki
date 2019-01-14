@@ -2,15 +2,12 @@ Welcome to the PhoneInfoga wiki!
 
 PhoneInfoga is one of the most advanced tools to scan phone numbers using only free resources. The goal is to first gather basic information such as country, area, carrier and line type on any international phone numbers with a very good accuracy. Then try to determine the VoIP provider or search for footprints on search engines to try identify the owner.
 
-## Get started
+## Summary
 
-- [Basic usage](Basic-usage)
+- [Introduction]()
+- [Get started](Basic-usage)
 - [Formatting phone numbers](Formatting)
 - [Dealing with Google captcha](Dealing-with-Google-captcha)
-
-## Footprinting proccess
-
-![](https://i.imgur.com/bWx79dy.png)
 
 ## License
 
