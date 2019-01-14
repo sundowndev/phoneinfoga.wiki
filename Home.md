@@ -5,8 +5,8 @@ PhoneInfoga is one of the most advanced tools to scan phone numbers using only f
 ## Get started
 
 - [Basic usage](Basic-usage)
-- [Formatting phone numbers](Formatting-phone-numbers)
-- [Deal with Google captcha](Deal-with-Google-captcha)
+- [Formatting phone numbers](Formatting)
+- [Dealing with Google captcha](Dealing-with-Google-captcha)
 
 ## Footprinting proccess
 
