@@ -1,5 +1,3 @@
-# Formating
-
 The tool only accepts E164 and International formats as input.
 
 - E164: +3396360XXXX
