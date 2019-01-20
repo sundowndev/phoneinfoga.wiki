@@ -62,6 +62,9 @@ Both free and premium resources are included. Be careful, the listing of a data 
 ### Individuals
 
     Facebook
+    Twitter
+    Instagram
+    Linkedin
     True People
     Fast People
     Background Check
