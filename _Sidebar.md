@@ -1,3 +1,5 @@
+## Get started
+
 - [Introduction](Introduction)
 - [Basic usage](Basic-usage)
 - [Formatting phone numbers](Formatting)
