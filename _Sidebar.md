@@ -1,4 +1,4 @@
-## Get started
+### Summary
 
 - [Introduction](Introduction)
 - [Basic usage](Basic-usage)
