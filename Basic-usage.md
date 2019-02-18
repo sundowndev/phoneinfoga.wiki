@@ -1,4 +1,6 @@
 ```
+$ python3 phoneinfoga.py -h
+
     ___ _                       _____        __                   
    / _ \ |__   ___  _ __   ___  \_   \_ __  / _| ___   __ _  __ _ 
   / /_)/ '_ \ / _ \| '_ \ / _ \  / /\/ '_ \| |_ / _ \ / _` |/ _` |
@@ -31,13 +33,13 @@ optional arguments:
   --no-ansi             Disable colored output
 ```
 
-Example (quotes are optional, use it when typing special formats) :
+#### Example (quotes are optional, use it when typing special formats)
 
 ```
 python3 phoneinfoga.py -n "(+42) 837544833"
 ```
 
-Check several numbers at once :
+#### Check several numbers at once
 
 ```
 python3 phoneinfoga.py -i numbers.txt -o results.txt
@@ -45,9 +47,9 @@ python3 phoneinfoga.py -i numbers.txt -o results.txt
 
 Input file must contain one phone number per line. Invalid numbers will be skipped.
 
-**Note: `--osint` is not compatible with `--output` option.**
+Note: `--osint` is not compatible with `--output` option.
 
-Use all scanners and run OSINT reconnaissance :
+#### Use all scanners and run OSINT reconnaissance
 
 ```
 python3 phoneinfoga.py -n +42837544833 -s all --osint
