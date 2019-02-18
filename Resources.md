@@ -91,7 +91,7 @@ Both free and premium resources are included. Be careful, the listing of a data 
 ### Google dork examples
 
 ```
-insubject:"+XXXXXXXXX" | insubject:"+XXXXX" | insubject:"XXXXX XXX XXX
+insubject:"+XXXXXXXXX" | insubject:"+XXXXX" | insubject:"XXXXX XXX XXX"
 insubject:"XXXXXXXXX" | intitle:"XXXXXXXXX"
 intext:"XXXXXXXXX" ext:doc | ext:docx | ext:odt | ext:pdf | ext:rtf | ext:sxw | ext:psw | ext:ppt | ext:pptx | ext:pps | ext:csv | ext:txt | ext:html
 site:"hs3x.com" intext:"+XXXXXXXXX"
