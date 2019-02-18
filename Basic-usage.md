@@ -39,7 +39,13 @@ optional arguments:
 python3 phoneinfoga.py -n "(+42) 837544833"
 ```
 
-#### Check several numbers at once
+#### Output is buggy in your terminal ? Disable colors
+
+```
+python3 phoneinfoga.py -n "+42837544833" --no-ansi
+```
+
+#### Check several numbers at once and send results to a file
 
 ```
 python3 phoneinfoga.py -i numbers.txt -o results.txt
