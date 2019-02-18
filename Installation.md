@@ -18,8 +18,8 @@ Install requirements :
 python3 -m pip install -r requirements.txt
 ```
 
-To ensure everything works, use the `-v` option to show the version : 
+To ensure everything works, use the `-h` option to show help message : 
 
 ```shell
-python3 phoneinfoga.py -v
+python3 phoneinfoga.py -h
 ```
