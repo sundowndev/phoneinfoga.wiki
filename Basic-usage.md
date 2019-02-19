@@ -45,7 +45,7 @@ Country code and minus signs will be escaped so typing US-based numbers becomes 
 python3 phoneinfoga.py -n "+1 555-444-3333"
 ```
 
-Note the country code is essential.
+Note that the country code is essential. You don't know which country code to use ? [Find it here](https://www.countrycode.org/)
 
 #### Output is buggy in your terminal ? Disable colors
 
