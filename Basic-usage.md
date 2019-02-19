@@ -39,6 +39,14 @@ optional arguments:
 python3 phoneinfoga.py -n "(+42) 837544833"
 ```
 
+Country code and minus signs will be escaped so typing US-based numbers becomes easier : 
+
+```
+python3 phoneinfoga.py -n "+1 555-444-3333"
+```
+
+Note the country code is essential.
+
 #### Output is buggy in your terminal ? Disable colors
 
 ```
@@ -53,13 +61,15 @@ python3 phoneinfoga.py -i numbers.txt -o results.txt
 
 Input file must contain one phone number per line. Invalid numbers will be skipped.
 
-Note: `--osint` is not compatible with `--output` option.
+Note: At the moment, `--output` is not compatible with `--osint` option. [See this issue](https://github.com/sundowndev/PhoneInfoga/issues/1)
 
 #### Use all scanners and run OSINT reconnaissance
 
 ```
 python3 phoneinfoga.py -n +42837544833 -s all --osint
 ```
+
+OSINT reconnaissance is the [footprinting](https://en.wikipedia.org/wiki/Footprinting) feature using Google search engine and [Google Dorks](https://en.wikipedia.org/wiki/Google_hacking). The name of this feature can be confusing, the whole tool is using OSINT reconnaissance, as soon as you run a scanner. But the `--osint` option is about phone number footprints.
 
 ## Available scanners
 
@@ -68,9 +78,30 @@ Use `any` to disable this feature. Default value: `all`
 - numverify
 - ovh
 
+#### Examples
 
-Example : check for a number range on OVH :
+Check for a number range on OVH :
 
 ```
-python3 phoneinfoga.py -n +42837544833 -s ovh
+python3 phoneinfoga.py -n "+33 01 88 33 40 32" -s ovh
+```
+
+Output : 
+
+```
+[!] ---- Fetching informations for 330188334032 ---- [!]
+[-] Running local scan...
+[+] International format: +33 1 88 33 40 32
+[+] Local format: 0188334032
+[+] Country found: France (+33)
+[+] City/Area: France
+[+] Carrier: 
+[+] Timezone: Europe/Paris
+[-] The number is valid and possible.
+[-] Running OVH scan...
+[-] 1 result found in OVH database
+[+] Number range: 018833xxxx
+[+] City: Paris
+[+] Zip code: 
+[-] Continue scanning ? (y/N)
 ```
