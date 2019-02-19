@@ -78,6 +78,10 @@ Use `any` to disable this feature. Default value: `all`
 - numverify
 - ovh
 
+**Numverify** provide standard but useful informations such as number's country code, location, line type and carrier.
+
+**OVH** is, besides being a web and cloud hosting company, a telecom provider with several VoIP numbers in the Europe. Thanks to their API-key free [REST API](https://api.ovh.com/), we are able to tell if a number is owned by OVH Telecom or not.
+
 #### Examples
 
 Check for a number range on OVH :
