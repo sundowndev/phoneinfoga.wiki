@@ -33,7 +33,7 @@ optional arguments:
   --no-ansi             Disable colored output
 ```
 
-#### Example (quotes are optional, use it when typing special formats)
+### Basic scan (quotes are optional, use it when typing special formats)
 
 ```
 python3 phoneinfoga.py -n "(+42) 837544833"
@@ -47,13 +47,15 @@ python3 phoneinfoga.py -n "+1 555-444-3333"
 
 Note that the country code is essential. You don't know which country code to use ? [Find it here](https://www.countrycode.org/)
 
-#### Output is buggy in your terminal ? Disable colors
+### Output is buggy in your terminal ? Disable colors
 
 ```
 python3 phoneinfoga.py -n "+42837544833" --no-ansi
 ```
 
-#### Check several numbers at once and send results to a file
+### Output file
+
+Check several numbers at once and send results to a file.
 
 ```
 python3 phoneinfoga.py -i numbers.txt -o results.txt
@@ -63,7 +65,9 @@ Input file must contain one phone number per line. Invalid numbers will be skipp
 
 Note: At the moment, `--output` is not compatible with `--osint` option. [See this issue](https://github.com/sundowndev/PhoneInfoga/issues/1)
 
-#### Use all scanners and run OSINT reconnaissance
+### Deep scan
+
+Use all scanners and run OSINT reconnaissance.
 
 ```
 python3 phoneinfoga.py -n +42837544833 -s all --osint
