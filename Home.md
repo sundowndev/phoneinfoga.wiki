@@ -15,6 +15,7 @@ PhoneInfoga is one of the most advanced tools to scan phone numbers using only f
 
 - Allow to use PhoneInfoga as a python library (API doc is coming)
 - Implement data breach search
+- Docker image
 
 ## License
 
