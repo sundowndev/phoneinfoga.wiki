@@ -11,11 +11,14 @@ PhoneInfoga is one of the most advanced tools to scan phone numbers using only f
 - [Dealing with Google captcha](Dealing-with-Google-captcha)
 - [Resources](Resources)
 
-## Roadmap
+## To do
 
 - Allow to use PhoneInfoga as a python library (API doc is coming)
 - Implement data breach search
+- Unit tests (actual CI is sh*t)
 - Docker image
+
+Want to contribute ? Clone and open some PRs!
 
 ## License
 
