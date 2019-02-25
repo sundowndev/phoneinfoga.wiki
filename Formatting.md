@@ -38,6 +38,15 @@ For example, French people usually write numbers that way online : *06.20.30.40.
 
 For US-based numbers, the most common format is : *543-456-1234*.
 
+Here are some examples of custom formatting for US-based phone numbers : 
+
+- (618) 5551212
+- (618) 555-1212
+- (618) 555.1212
+- (618)5551212
+- (618)555-1212
+- (618)555.1212
+
 ## Local scan formatting
 
 The local scan create several variables to be used in OSINT footprinting.
