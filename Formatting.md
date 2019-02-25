@@ -32,4 +32,28 @@ Here’s the same phone number in E.164 formatting: +442071838750
 
 Sometimes the phone number has footprints but is used with a different formatting. This is a problem because for example if we search for "+15417543010", we'll not find web pages that write it that way : "(541) 754–3010". So the tool use a (optional) custom formatting given by the user to find further and more accurate results.
 
-To use this feature properly and make the results more valuable, try to use a format that someone of the number' country would usually use to share the phone number online. For example, French people usually write numbers that way online : *06.20.30.40.50*, *06 20 30 40 50*.
+To use this feature properly and make the results more valuable, try to use a format that someone of the number' country would usually use to share the phone number online.
+
+For example, French people usually write numbers that way online : *06.20.30.40.50*, *06 20 30 40 50*.
+
+For US-based numbers, the most common format is : *543-456-1234*.
+
+## Local scan formatting
+
+The local scan create several variables to be used in OSINT footprinting.
+
+Examples : 
+
+```
+number: 18665196696
+localNumber: 8665196696
+internationalNumber: +1 866-519-6696
+numberCountry: US
+numberCountryCode: +1
+
+number: 33666519669
+localNumber: 666519669
+internationalNumber: +33 6 66 51 96 69
+numberCountry: FR
+numberCountryCode: +33
+```
