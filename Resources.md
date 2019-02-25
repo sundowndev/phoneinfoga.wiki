@@ -10,7 +10,6 @@
 - https://countrycode.org/
 - http://www.countryareacode.net/en/
 - http://directory.didww.com/area-prefixes
-- http://hs3x.com/
 - http://www.numinfo.net/
 - https://gist.github.com/Goles/3196253
 
