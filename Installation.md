@@ -1,6 +1,8 @@
-The only way to install PhoneInfoga is to download source code then install dependencies.
+### With Git
 
-You'll need : 
+To install PhoneInfoga, you'll need to download source code then install dependencies.
+
+Requirements : 
 
 - Python 3
 - Pip 3
@@ -22,4 +24,18 @@ To ensure everything works, use the `-h` option to show help message :
 
 ```shell
 python3 phoneinfoga.py -h
+```
+
+### With Docker
+
+#### Build
+
+```bash
+docker build --rm=true -t phoneinfoga/latest .
+```
+
+#### Usage
+
+```bash
+docker run --rm -it phoneinfoga/latest --help
 ```
