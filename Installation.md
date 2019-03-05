@@ -26,7 +26,7 @@ To ensure everything works, use the `-h` option to show help message :
 python3 phoneinfoga.py -h
 ```
 
-### Update
+#### Update
 
 ```bash
 git pull
@@ -48,7 +48,7 @@ docker build --rm=true -t phoneinfoga/latest .
 docker run --rm -it phoneinfoga/latest -n <number> [OPTIONS]
 ```
 
-### Update
+#### Update
 
 ```bash
 docker run --rm -it phoneinfoga/latest --update
