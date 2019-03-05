@@ -26,6 +26,14 @@ To ensure everything works, use the `-h` option to show help message :
 python3 phoneinfoga.py -h
 ```
 
+### Update
+
+```bash
+git pull
+# or
+python3 phoneinfoga.py --update
+```
+
 ### With Docker
 
 #### Build
@@ -38,4 +46,10 @@ docker build --rm=true -t phoneinfoga/latest .
 
 ```bash
 docker run --rm -it phoneinfoga/latest -n <number> [OPTIONS]
+```
+
+### Update
+
+```bash
+docker run --rm -it phoneinfoga/latest --update
 ```
