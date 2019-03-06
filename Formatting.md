@@ -73,7 +73,7 @@ For European countries (France as example) :
 - (0033)018-648-140-7
 - +33/018 648 140 7
 
-## Local scan formatting
+## Local scan formatting (for developers)
 
 The local scan create several variables to be used in OSINT footprinting.
 
