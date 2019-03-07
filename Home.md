@@ -17,7 +17,7 @@ PhoneInfoga is one of the most advanced tools to scan phone numbers using only f
 - Reconnaissance feature to search footprints using several custom formats
 - Unit tests (actual CI is sh*t)
 - Support Google API key
-- Renamed osint option to footprints
+- Rename osint option to footprints
 
 Want to contribute? Clone and open some PRs!
 
