@@ -11,12 +11,13 @@ PhoneInfoga is one of the most advanced tools to scan phone numbers using only f
 - [Dealing with Google captcha](Dealing-with-Google-captcha)
 - [Resources](Resources)
 
-## To do
+## To do list
 
 - Implement data breach search
 - Reconnaissance feature to search footprints using several custom formats
 - Unit tests (actual CI is sh*t)
 - Support Google API key
+- Renamed osint option to footprints
 
 Want to contribute? Clone and open some PRs!
 
