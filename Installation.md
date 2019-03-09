@@ -34,7 +34,7 @@ git pull
 python3 phoneinfoga.py --update
 ```
 
-### With Docker
+### With Docker (`develop` branch)
 
 #### Build
 
