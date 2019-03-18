@@ -80,15 +80,25 @@ The local scan create several variables to be used in OSINT footprinting.
 Examples : 
 
 ```
-number: 18665196696
-localNumber: 8665196696
-internationalNumber: +1 866-519-6696
-numberCountry: US
-numberCountryCode: +1
+{
+    'input': '+1 512-618-1212',
+    'default': '15126181212',
+    'local': '5126181212',
+    'international': '+1 512-618-1212',
+    'country': 'United States',
+    'countryCode': '+1',
+    'location': 'Texas',
+    'carrier': ''
+}
 
-number: 33666519669
-localNumber: 666519669
-internationalNumber: +33 6 66 51 96 69
-numberCountry: FR
-numberCountryCode: +33
+{
+    'input': '+33 0666519669',
+    'default': '33666519669',
+    'local': '666519669',
+    'international': '+33 666519669',
+    'country': 'France',
+    'countryCode': '+33',
+    'location': 'France',
+    'carrier': 'Bouygues'
+}
 ```
