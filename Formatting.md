@@ -87,6 +87,7 @@ Examples :
     'international': '+1 512-618-1212',
     'country': 'United States',
     'countryCode': '+1',
+    'countryIsoCode': 'US',
     'location': 'Texas',
     'carrier': ''
 }
@@ -98,6 +99,7 @@ Examples :
     'international': '+33 666519669',
     'country': 'France',
     'countryCode': '+33',
+    'countryIsoCode': 'FR',
     'location': 'France',
     'carrier': 'Bouygues'
 }
