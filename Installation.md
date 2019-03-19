@@ -20,6 +20,12 @@ Install requirements :
 python3 -m pip install -r requirements.txt
 ```
 
+Create the config file : 
+
+```shell
+cp config.example.py config.py 
+```
+
 To ensure everything works, use the `-h` option to show help message : 
 
 ```shell
