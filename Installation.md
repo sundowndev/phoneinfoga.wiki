@@ -26,18 +26,10 @@ Create the config file :
 cp config.example.py config.py 
 ```
 
-To ensure everything works, use the `-h` option to show help message : 
+To ensure everything works, use the `-v` option to show the version : 
 
 ```shell
-python3 phoneinfoga.py -h
-```
-
-#### Update
-
-```bash
-git pull
-# or
-python3 phoneinfoga.py --update
+python3 phoneinfoga.py -v
 ```
 
 ### With Docker (`develop` branch)
@@ -52,10 +44,4 @@ docker build --rm=true -t phoneinfoga/latest .
 
 ```bash
 docker run --rm -it phoneinfoga/latest -n <number> [OPTIONS]
-```
-
-#### Update
-
-```bash
-docker run --rm -it phoneinfoga/latest --update
 ```
