@@ -35,23 +35,17 @@ python3 phoneinfoga.py -n "+1 555-444-3333"
 
 Note that the country code is essential. You don't know which country code to use ? [Find it here](https://www.countrycode.org/)
 
-#### Output is buggy in your terminal ? Disable colors
-
-```
-python3 phoneinfoga.py -n "+42837544833" --no-ansi
-```
-
 #### Output file
 
-Check several numbers at once and send results to a file.
+Check several numbers at once and send results to a file. Optionally, ensure no color code is used with `--no-ansi`
 
 ```
-python3 phoneinfoga.py -i numbers.txt -o results.txt
+python3 phoneinfoga.py -i numbers.txt -o results.txt --no-ansi
 ```
 
 Input file must contain one phone number per line. Invalid numbers will be skipped.
 
-Note: `--output` is compatible with footprints scanner but may have some issues.
+Note: `--output` is compatible with footprints scanner and recon option but you may have some issues. As `input()` function does not print before asking the user input, you may encounter empty input. I'm working on it.
 
 #### Footprinting
 
