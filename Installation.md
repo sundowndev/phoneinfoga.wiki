@@ -32,7 +32,7 @@ To ensure everything works, use the `-v` option to show the version :
 python3 phoneinfoga.py -v
 ```
 
-### With Docker (`develop` branch)
+### With Docker
 
 #### Build
 
