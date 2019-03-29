@@ -4,23 +4,23 @@ To install PhoneInfoga, you'll need to download source code then install depende
 
 Requirements : 
 
-- Python 3
-- Pip 3
+- python3
+- python3-pip
 
-Clone the repository : 
+**Clone the repository :**
 
 ```shell
 git clone https://github.com/sundowndev/PhoneInfoga
 cd PhoneInfoga/
 ```
 
-Install requirements : 
+**Install requirements :**
 
 ```shell
 python3 -m pip install -r requirements.txt
 ```
 
-Create the config file : 
+**Create the config file :**
 
 ```shell
 cp config.example.py config.py 
