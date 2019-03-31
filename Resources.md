@@ -21,6 +21,14 @@ Both free and premium resources are included. Be careful, the listing of a data 
 
 - scamcallfighters.com
 - signal-arnaques.com
+- whosenumber.info
+- findwhocallsme.com
+- yellowpages.ca
+- phonenumbers.ie
+- who-calledme.com
+- usphonesearch.net
+- whocalled.us
+- quinumero.info
 
 ### Disposable numbers
 
@@ -58,6 +66,7 @@ Both free and premium resources are included. Be careful, the listing of a data 
 - smsreceiveonline.com
 - smslisten.com
 - sms.sellaite.com
+- smslive.co
 
 ### Individuals
 
