@@ -9,6 +9,6 @@ from phoneinfoga import localScan
 
 number = '+1 555-444-3333'
 
-# Don't forget to enable json, otherwise it will directly print results
-numberScan = phoneinfoga.localScan(number, json=True)
+# Don't forget to specify print option, otherwise it will directly print results
+numberScan = phoneinfoga.localScan(number, print=False)
 ~~~
