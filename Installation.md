@@ -50,5 +50,6 @@ docker build --rm=true -t phoneinfoga/latest .
 #### Usage
 
 ```bash
+# docker run --rm -it phoneinfoga/latest --help
 docker run --rm -it phoneinfoga/latest -n <number> [OPTIONS]
 ```
