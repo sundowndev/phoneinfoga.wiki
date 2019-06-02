@@ -2,8 +2,7 @@ To install PhoneInfoga, you'll need to download source code then install depende
 
 Requirements : 
 
-- python3
-- python3-pip
+- python3 and python3-pip or Docker
 - git or wget and curl
 
 **Clone the repository :**
@@ -39,7 +38,9 @@ To ensure everything works, use the `-v` option to show the version :
 python3 phoneinfoga.py -v
 ```
 
-### With Docker
+### Using Docker
+
+Download the source code, then build the docker image in order to use the tool from a container.
 
 #### Build
 
