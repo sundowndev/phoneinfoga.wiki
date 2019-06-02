@@ -1,17 +1,24 @@
-### With Git
-
 To install PhoneInfoga, you'll need to download source code then install dependencies.
 
 Requirements : 
 
 - python3
 - python3-pip
+- git or wget and curl
 
 **Clone the repository :**
 
 ```shell
 git clone https://github.com/sundowndev/PhoneInfoga
 cd PhoneInfoga/
+```
+
+You can also download the source code archive : 
+
+```shell
+wget $(curl -s https://api.github.com/repos/sundowndev/phoneinfoga/releases/latest | grep tarball_url | cut -d '"' -f 4) -O PhoneInfoga.tar.gz
+tar -xvzf PhoneInfoga.tar.gz
+cd sundowndev*
 ```
 
 **Install requirements :**
