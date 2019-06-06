@@ -45,8 +45,6 @@ python3 phoneinfoga.py -i numbers.txt -o results.txt --no-ansi
 
 Input file must contain one phone number per line. Invalid numbers will be skipped.
 
-Note: `--output` is compatible with footprints scanner and recon option but you may have some issues. As `input()` function does not print before asking the user input, you may encounter empty input. I'm working on it.
-
 #### Footprinting
 
 ```
