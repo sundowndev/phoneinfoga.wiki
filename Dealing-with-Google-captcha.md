@@ -20,6 +20,7 @@ If you have a Google search console API key, all you have to do is to edit the f
 - Go to https://console.developers.google.com/apis/credentials
 - Click on "Create credentials" and select API key
 - Copy the API key and click on close button. This is the value for `google_api_key` field in the config.py file
+- **Be sure to restrict the API key** to "Custom Search API"
 
 ----
 
