@@ -40,17 +40,29 @@ python3 phoneinfoga.py -v
 
 ### Using Docker
 
-Download the source code, then build the docker image in order to use the tool from a container.
+You can pull the repository directly from Docker hub
+
+```shell
+docker pull sundowndev/phoneinfoga:latest
+```
+
+Then run the tool
+
+```shell
+docker run --rm -it sundowndev/phoneinfoga --help
+```
+
+Or, you can download the source code, then build the docker image
 
 #### Build
 
-```bash
+```shell
 docker build --rm=true -t phoneinfoga/latest .
 ```
 
 #### Usage
 
-```bash
+```shell
 # docker run --rm -it phoneinfoga/latest --help
 docker run --rm -it phoneinfoga/latest -n <number> [OPTIONS]
 ```
