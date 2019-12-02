@@ -6,6 +6,6 @@ Welcome to the PhoneInfoga wiki!
 
 - Implement data breach search
 - Developer documentation
-- Real world investigation examples
+- REST API deployment
 
 Want to contribute? Clone and open some PRs!
