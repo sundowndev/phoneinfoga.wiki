@@ -5,6 +5,7 @@
 - Add an error handling for config file when it's missing
 - Improve code coverage with unit tests : see [contribute web page](https://sundowndev.github.io/PhoneInfoga/contribute/)
 - Reduce code complexity of functions and classes
+- Fix bugs related to Selenium and Geckodriver; most issues are related to the environment
 
 #### Long term goals
 
