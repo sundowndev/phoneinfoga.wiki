@@ -6,7 +6,7 @@
 - Improve code coverage with unit tests : see [contribute web page](https://sundowndev.github.io/PhoneInfoga/contribute/)
 - Reduce code complexity of functions and classes
 
-### Long term goals
+#### Long term goals
 
 - REST API deployment so it can be used As A Service
 - Create abstract classes to easily use a different browser or search engine if needed (e.g: Chrome browser, DuckDuckGo, Bing...)
