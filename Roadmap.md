@@ -12,4 +12,4 @@
 
 - REST API deployment so it can be used As A Service **[Priority:Low]**
 - Create abstract classes to easily use a different browser or search engine if needed (e.g: Chrome browser, DuckDuckGo, Bing...) **[Priority:Low]**
-- Implement rotating proxy feature (e.g: Luminati) **[Priority:Low]**
+- Implement rotating proxy feature (e.g: Luminati) **[Priority:Low]** Note: https://github.com/clarketm/proxy-list
